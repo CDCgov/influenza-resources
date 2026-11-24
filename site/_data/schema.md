@@ -61,6 +61,7 @@ supersedes: ""                                     # Slug of the resource this r
 | `authors` | list of strings | optional | Authoring person(s) or group(s). |
 | `revision` | string | optional | Document revision string (mirrors the document's own revision label). |
 | `supersedes` | string | optional | Slug (filename without `.md`) of the older resource this entry replaces. Allows UI to show "superseded" badges. |
+| `parent_resource` | string | optional | Path under `_resources/` (without `.md`) of the full document this entry is excerpted from, e.g. `epidemiology/2026-2027-influenza-season-surveillance-guidance`. Renders a "View full guidance" button. |
 
 ---
 

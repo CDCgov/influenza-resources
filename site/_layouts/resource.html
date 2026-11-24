@@ -67,6 +67,9 @@ bodyClass: "page-resource"
           {% if page.local_path %}
           <a href="{{ '/' | append: page.local_path | relative_url }}" class="button button-secondary" target="_blank" rel="noopener noreferrer">Download PDF</a>
           {% endif %}
+          {% if page.parent_resource %}
+          <a href="{{ '/resources/' | append: page.parent_resource | append: '/' | relative_url }}" class="button button-primary">View full guidance &rarr;</a>
+          {% endif %}
         </div>
 
         {% if content != "" %}
