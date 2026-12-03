@@ -37,30 +37,30 @@ Datasets:
 
 | Subtype    | Segment | EPI_SET          | DOI                                                                              | Sample Number |
 | :--------- | :------ | :--------------- | :------------------------------------------------------------------------------- | :------ |
-| H3N2       | HA      | EPI_SET_260713pc | [https://doi.org/10.55876/gis8.260713pc](https://doi.org/10.55876/gis8.260713pc) | 1170    |
-| H3N2       | MP      | EPI_SET_260713qr | [https://doi.org/10.55876/gis8.260713qr](https://doi.org/10.55876/gis8.260713qr) | 1599    |
-| H3N2       | NA      | EPI_SET_260713gc | [https://doi.org/10.55876/gis8.260713gc](https://doi.org/10.55876/gis8.260713gc) | 1525    |
-| H3N2       | NP      | EPI_SET_260713ey | [https://doi.org/10.55876/gis8.260713ey](https://doi.org/10.55876/gis8.260713ey) | 1703    |
-| H3N2       | NS      | EPI_SET_260713fq | [https://doi.org/10.55876/gis8.260713fq](https://doi.org/10.55876/gis8.260713fq) | 474     |
-| H3N2       | PA      | EPI_SET_260713df | [https://doi.org/10.55876/gis8.260713df](https://doi.org/10.55876/gis8.260713df) | 1642    |
-| H3N2       | PB1     | EPI_SET_260713hf | [https://doi.org/10.55876/gis8.260713hf](https://doi.org/10.55876/gis8.260713hf) | 1284    |
-| H3N2       | PB2     | EPI_SET_260713gs | [https://doi.org/10.55876/gis8.260713gs](https://doi.org/10.55876/gis8.260713gs) | 1418    |
-| H1N1pdm09  | HA      | EPI_SET_260713us | [https://doi.org/10.55876/gis8.260713us](https://doi.org/10.55876/gis8.260713us) | 891     |
-| H1N1pdm09  | MP      | EPI_SET_260713tw | [https://doi.org/10.55876/gis8.260713tw](https://doi.org/10.55876/gis8.260713tw) | 963     |
-| H1N1pdm09  | NA      | EPI_SET_260713zc | [https://doi.org/10.55876/gis8.260713zc](https://doi.org/10.55876/gis8.260713zc) | 951     |
-| H1N1pdm09  | NP      | EPI_SET_260713vz | [https://doi.org/10.55876/gis8.260713vz](https://doi.org/10.55876/gis8.260713vz) | 739     |
-| H1N1pdm09  | NS      | EPI_SET_260713dk | [https://doi.org/10.55876/gis8.260713dk](https://doi.org/10.55876/gis8.260713dk) | 482     |
-| H1N1pdm09  | PA      | EPI_SET_260713zm | [https://doi.org/10.55876/gis8.260713zm](https://doi.org/10.55876/gis8.260713zm) | 926     |
-| H1N1pdm09  | PB1     | EPI_SET_260713rq | [https://doi.org/10.55876/gis8.260713rq](https://doi.org/10.55876/gis8.260713rq) | 1137    |
-| H1N1pdm09  | PB2     | EPI_SET_260713on | [https://doi.org/10.55876/gis8.260713on](https://doi.org/10.55876/gis8.260713on) | 1220    |
-| B Victoria | HA      | EPI_SET_260713yc | [https://doi.org/10.55876/gis8.260713yc](https://doi.org/10.55876/gis8.260713yc) | 1039    |
-| B Victoria | MP      | EPI_SET_260713yo | [https://doi.org/10.55876/gis8.260713yo](https://doi.org/10.55876/gis8.260713yo) | 882     |
-| B Victoria | NA      | EPI_SET_260713sn | [https://doi.org/10.55876/gis8.260713sn](https://doi.org/10.55876/gis8.260713sn) | 1413    |
-| B Victoria | NP      | EPI_SET_260713sk | [https://doi.org/10.55876/gis8.260713sk](https://doi.org/10.55876/gis8.260713sk) | 1178    |
-| B Victoria | NS      | EPI_SET_260713rw | [https://doi.org/10.55876/gis8.260713rw](https://doi.org/10.55876/gis8.260713rw) | 1549    |
-| B Victoria | PA      | EPI_SET_260713vf | [https://doi.org/10.55876/gis8.260713vf](https://doi.org/10.55876/gis8.260713vf) | 1045    |
-| B Victoria | PB1     | EPI_SET_260713pv | [https://doi.org/10.55876/gis8.260713pv](https://doi.org/10.55876/gis8.260713pv) | 889     |
-| B Victoria | PB2     | EPI_SET_260713cx | [https://doi.org/10.55876/gis8.260713cx](https://doi.org/10.55876/gis8.260713cx) | 998     |
+| H3N2 | HA | EPI_SET_261202zn | [https://doi.org/10.55876/gis8.261202zn](https://doi.org/10.55876/gis8.261202zn) | 1280 |
+| H3N2 | MP | EPI_SET_261202uo | [https://doi.org/10.55876/gis8.261202uo](https://doi.org/10.55876/gis8.261202uo) | 1791 |
+| H3N2 | NA | EPI_SET_261202nk | [https://doi.org/10.55876/gis8.261202nk](https://doi.org/10.55876/gis8.261202nk) | 1737 |
+| H3N2 | NP | EPI_SET_261202xe | [https://doi.org/10.55876/gis8.261202xe](https://doi.org/10.55876/gis8.261202xe) | 1893 |
+| H3N2 | NS | EPI_SET_261202ev | [https://doi.org/10.55876/gis8.261202ev](https://doi.org/10.55876/gis8.261202ev) | 498 |
+| H3N2 | PA | EPI_SET_261202cg | [https://doi.org/10.55876/gis8.261202cg](https://doi.org/10.55876/gis8.261202cg) | 1795 |
+| H3N2 | PB1 | EPI_SET_261202oc | [https://doi.org/10.55876/gis8.261202oc](https://doi.org/10.55876/gis8.261202oc) | 1385 |
+| H3N2 | PB2 | EPI_SET_261202om | [https://doi.org/10.55876/gis8.261202om](https://doi.org/10.55876/gis8.261202om) | 1547 |
+| H1N1pdm09 | HA | EPI_SET_261202ks | [https://doi.org/10.55876/gis8.261202ks](https://doi.org/10.55876/gis8.261202ks) | 930 |
+| H1N1pdm09 | MP | EPI_SET_261202au | [https://doi.org/10.55876/gis8.261202au](https://doi.org/10.55876/gis8.261202au) | 1030 |
+| H1N1pdm09 | NA | EPI_SET_261202cs | [https://doi.org/10.55876/gis8.261202cs](https://doi.org/10.55876/gis8.261202cs) | 979 |
+| H1N1pdm09 | NP | EPI_SET_261202zw | [https://doi.org/10.55876/gis8.261202zw](https://doi.org/10.55876/gis8.261202zw) | 784 |
+| H1N1pdm09 | NS | EPI_SET_261202df | [https://doi.org/10.55876/gis8.261202df](https://doi.org/10.55876/gis8.261202df) | 481 |
+| H1N1pdm09 | PA | EPI_SET_261202rf | [https://doi.org/10.55876/gis8.261202rf](https://doi.org/10.55876/gis8.261202rf) | 969 |
+| H1N1pdm09 | PB1 | EPI_SET_261202dy | [https://doi.org/10.55876/gis8.261202dy](https://doi.org/10.55876/gis8.261202dy) | 1215 |
+| H1N1pdm09 | PB2 | EPI_SET_261202bn | [https://doi.org/10.55876/gis8.261202bn](https://doi.org/10.55876/gis8.261202bn) | 1287 |
+| B Victoria | HA | EPI_SET_261202gz | [https://doi.org/10.55876/gis8.261202gz](https://doi.org/10.55876/gis8.261202gz) | 1171 |
+| B Victoria | MP | EPI_SET_261202bt | [https://doi.org/10.55876/gis8.261202bt](https://doi.org/10.55876/gis8.261202bt) | 1014 |
+| B Victoria | NA | EPI_SET_261202ge | [https://doi.org/10.55876/gis8.261202ge](https://doi.org/10.55876/gis8.261202ge) | 1635 |
+| B Victoria | NP | EPI_SET_261202od | [https://doi.org/10.55876/gis8.261202od](https://doi.org/10.55876/gis8.261202od) | 1381 |
+| B Victoria | NS | EPI_SET_261202ye | [https://doi.org/10.55876/gis8.261202ye](https://doi.org/10.55876/gis8.261202ye) | 1832 |
+| B Victoria | PA | EPI_SET_261202wd | [https://doi.org/10.55876/gis8.261202wd](https://doi.org/10.55876/gis8.261202wd) | 1191 |
+| B Victoria | PB1 | EPI_SET_261202ka | [https://doi.org/10.55876/gis8.261202ka](https://doi.org/10.55876/gis8.261202ka) | 997 |
+| B Victoria | PB2 | EPI_SET_261202gc | [https://doi.org/10.55876/gis8.261202gc](https://doi.org/10.55876/gis8.261202gc) | 1090 |
 
 ## Contemporary
 
@@ -74,45 +74,45 @@ Datasets:
 
 | Subtype    | Segment | EPI_SET          | DOI                                                                              | Sample Number |
 | :--------- | :------ | :--------------- | :------------------------------------------------------------------------------- | :------ |
-| H3N2       | HA      | EPI_SET_260713co | [https://doi.org/10.55876/gis8.260713co](https://doi.org/10.55876/gis8.260713co) | 718     |
-| H3N2       | MP      | EPI_SET_260713wg | [https://doi.org/10.55876/gis8.260713wg](https://doi.org/10.55876/gis8.260713wg) | 1329    |
-| H3N2       | NA      | EPI_SET_260713hw | [https://doi.org/10.55876/gis8.260713hw](https://doi.org/10.55876/gis8.260713hw) | 1092    |
-| H3N2       | NP      | EPI_SET_260713tq | [https://doi.org/10.55876/gis8.260713tq](https://doi.org/10.55876/gis8.260713tq) | 1358    |
-| H3N2       | NS      | EPI_SET_260713ms | [https://doi.org/10.55876/gis8.260713ms](https://doi.org/10.55876/gis8.260713ms) | 413     |
-| H3N2       | PA      | EPI_SET_260713fh | [https://doi.org/10.55876/gis8.260713fh](https://doi.org/10.55876/gis8.260713fh) | 1352    |
-| H3N2       | PB1     | EPI_SET_260713sq | [https://doi.org/10.55876/gis8.260713sq](https://doi.org/10.55876/gis8.260713sq) | 917     |
-| H3N2       | PB2     | EPI_SET_260713bz | [https://doi.org/10.55876/gis8.260713bz](https://doi.org/10.55876/gis8.260713bz) | 1088    |
-| H1N1pdm09  | HA      | EPI_SET_260713bg | [https://doi.org/10.55876/gis8.260713bg](https://doi.org/10.55876/gis8.260713bg) | 459     |
-| H1N1pdm09  | MP      | EPI_SET_260713wd | [https://doi.org/10.55876/gis8.260713wd](https://doi.org/10.55876/gis8.260713wd) | 767     |
-| H1N1pdm09  | NA      | EPI_SET_260713td | [https://doi.org/10.55876/gis8.260713td](https://doi.org/10.55876/gis8.260713td) | 545     |
-| H1N1pdm09  | NP      | EPI_SET_260713sr | [https://doi.org/10.55876/gis8.260713sr](https://doi.org/10.55876/gis8.260713sr) | 522     |
-| H1N1pdm09  | NS      | EPI_SET_260713vw | [https://doi.org/10.55876/gis8.260713vw](https://doi.org/10.55876/gis8.260713vw) | 320     |
-| H1N1pdm09  | PA      | EPI_SET_260713dg | [https://doi.org/10.55876/gis8.260713dg](https://doi.org/10.55876/gis8.260713dg) | 734     |
-| H1N1pdm09  | PB1     | EPI_SET_260713og | [https://doi.org/10.55876/gis8.260713og](https://doi.org/10.55876/gis8.260713og) | 947     |
-| H1N1pdm09  | PB2     | EPI_SET_260713tp | [https://doi.org/10.55876/gis8.260713tp](https://doi.org/10.55876/gis8.260713tp) | 863     |
-| B Victoria | HA      | EPI_SET_260713ym | [https://doi.org/10.55876/gis8.260713ym](https://doi.org/10.55876/gis8.260713ym) | 701     |
-| B Victoria | MP      | EPI_SET_260713oq | [https://doi.org/10.55876/gis8.260713oq](https://doi.org/10.55876/gis8.260713oq) | 668     |
-| B Victoria | NA      | EPI_SET_260713nk | [https://doi.org/10.55876/gis8.260713nk](https://doi.org/10.55876/gis8.260713nk) | 906     |
-| B Victoria | NP      | EPI_SET_260713bu | [https://doi.org/10.55876/gis8.260713bu](https://doi.org/10.55876/gis8.260713bu) | 955     |
-| B Victoria | NS      | EPI_SET_260713cy | [https://doi.org/10.55876/gis8.260713cy](https://doi.org/10.55876/gis8.260713cy) | 1431    |
-| B Victoria | PA      | EPI_SET_260713go | [https://doi.org/10.55876/gis8.260713go](https://doi.org/10.55876/gis8.260713go) | 917     |
-| B Victoria | PB1     | EPI_SET_260713xs | [https://doi.org/10.55876/gis8.260713xs](https://doi.org/10.55876/gis8.260713xs) | 782     |
-| B Victoria | PB2     | EPI_SET_260713kn | [https://doi.org/10.55876/gis8.260713kn](https://doi.org/10.55876/gis8.260713kn) | 880     |
+| H3N2 | HA | EPI_SET_261202tc | [https://doi.org/10.55876/gis8.261202tc](https://doi.org/10.55876/gis8.261202tc) | 827 |
+| H3N2 | MP | EPI_SET_261202sy | [https://doi.org/10.55876/gis8.261202sy](https://doi.org/10.55876/gis8.261202sy) | 1521 |
+| H3N2 | NA | EPI_SET_261202kv | [https://doi.org/10.55876/gis8.261202kv](https://doi.org/10.55876/gis8.261202kv) | 1304 |
+| H3N2 | NP | EPI_SET_261202dp | [https://doi.org/10.55876/gis8.261202dp](https://doi.org/10.55876/gis8.261202dp) | 1549 |
+| H3N2 | NS | EPI_SET_261202ay | [https://doi.org/10.55876/gis8.261202ay](https://doi.org/10.55876/gis8.261202ay) | 436 |
+| H3N2 | PA | EPI_SET_261202gh | [https://doi.org/10.55876/gis8.261202gh](https://doi.org/10.55876/gis8.261202gh) | 1508 |
+| H3N2 | PB1 | EPI_SET_261202pz | [https://doi.org/10.55876/gis8.261202pz](https://doi.org/10.55876/gis8.261202pz) | 1015 |
+| H3N2 | PB2 | EPI_SET_261202yp | [https://doi.org/10.55876/gis8.261202yp](https://doi.org/10.55876/gis8.261202yp) | 1219 |
+| H1N1pdm09 | HA | EPI_SET_261202br | [https://doi.org/10.55876/gis8.261202br](https://doi.org/10.55876/gis8.261202br) | 499 |
+| H1N1pdm09 | MP | EPI_SET_261202tm | [https://doi.org/10.55876/gis8.261202tm](https://doi.org/10.55876/gis8.261202tm) | 832 |
+| H1N1pdm09 | NA | EPI_SET_261202rt | [https://doi.org/10.55876/gis8.261202rt](https://doi.org/10.55876/gis8.261202rt) | 578 |
+| H1N1pdm09 | NP | EPI_SET_261202yk | [https://doi.org/10.55876/gis8.261202yk](https://doi.org/10.55876/gis8.261202yk) | 569 |
+| H1N1pdm09 | NS | EPI_SET_261202qm | [https://doi.org/10.55876/gis8.261202qm](https://doi.org/10.55876/gis8.261202qm) | 321 |
+| H1N1pdm09 | PA | EPI_SET_261202nf | [https://doi.org/10.55876/gis8.261202nf](https://doi.org/10.55876/gis8.261202nf) | 777 |
+| H1N1pdm09 | PB1 | EPI_SET_261202cx | [https://doi.org/10.55876/gis8.261202cx](https://doi.org/10.55876/gis8.261202cx) | 1027 |
+| H1N1pdm09 | PB2 | EPI_SET_261202xb | [https://doi.org/10.55876/gis8.261202xb](https://doi.org/10.55876/gis8.261202xb) | 931 |
+| B Victoria | HA | EPI_SET_261202yb | [https://doi.org/10.55876/gis8.261202yb](https://doi.org/10.55876/gis8.261202yb) | 831 |
+| B Victoria | MP | EPI_SET_261202fn | [https://doi.org/10.55876/gis8.261202fn](https://doi.org/10.55876/gis8.261202fn) | 820 |
+| B Victoria | NA | EPI_SET_261202sh | [https://doi.org/10.55876/gis8.261202sh](https://doi.org/10.55876/gis8.261202sh) | 1128 |
+| B Victoria | NP | EPI_SET_261202pd | [https://doi.org/10.55876/gis8.261202pd](https://doi.org/10.55876/gis8.261202pd) | 1158 |
+| B Victoria | NS | EPI_SET_261202bx | [https://doi.org/10.55876/gis8.261202bx](https://doi.org/10.55876/gis8.261202bx) | 1713 |
+| B Victoria | PA | EPI_SET_261202na | [https://doi.org/10.55876/gis8.261202na](https://doi.org/10.55876/gis8.261202na) | 1063 |
+| B Victoria | PB1 | EPI_SET_261202sk | [https://doi.org/10.55876/gis8.261202sk](https://doi.org/10.55876/gis8.261202sk) | 892 |
+| B Victoria | PB2 | EPI_SET_261202ao | [https://doi.org/10.55876/gis8.261202ao](https://doi.org/10.55876/gis8.261202ao) | 972 |
 
 ## Reagent References
 
 Reagent references are samples representing current CDC ferret antisera used in phenotypic tests.
 
 | Subtype    | EPI_SET          | DOI                                                                              | Sample Number |
-| :--------- | :--------------- | :------------------------------------------------------------------------------- | :------ |
-| H3N2       | EPI_SET_260827fs | [https://doi.org/10.55876/gis8.260827fs](https://doi.org/10.55876/gis8.260827fs) | 62      |
-| H1N1pdm09  | EPI_SET_260827mr | [https://doi.org/10.55876/gis8.260827mr](https://doi.org/10.55876/gis8.260827mr) | 46      |
-| B Victoria | EPI_SET_260827zv | [https://doi.org/10.55876/gis8.260827zv](https://doi.org/10.55876/gis8.260827zv) | 33      |
+| :--------- | :--------------- | :--------------------------------------------------------------------------------- | :------ |
+| H3N2 | EPI_SET_261202hp | [https://doi.org/10.55876/gis8.261202hp](https://doi.org/10.55876/gis8.261202hp) | 56 |
+| H1N1pdm09 | EPI_SET_261202tv | [https://doi.org/10.55876/gis8.261202tv](https://doi.org/10.55876/gis8.261202tv) | 55 |
+| B Victoria | EPI_SET_261202np | [https://doi.org/10.55876/gis8.261202np](https://doi.org/10.55876/gis8.261202np) | 36 |
 
 ## Notes on Datasets
 
 - Datasets will be updated quarterly
-- The [Complete](#complete) dataset was generated on **2026-07-13**
-- The [Contemporary](#contemporary) dataset was generated on **2026-07-13**
-- The [Reagent References](#reagent-references) dataset was generated on **2026-08-27**
+- The [Complete](#complete) dataset was updated on **2026-12-02**
+- The [Contemporary](#contemporary) dataset was updated on **2026-12-02**
+- The [Reagent References](#reagent-references) dataset was updated on **2026-12-02**
 
