@@ -6,7 +6,7 @@ summary: >-
   Curated GISAID EPI_SET genetic sequence references for seasonal influenza
   (H3N2, H1N1pdm09, B Victoria), including Complete and Contemporary per-segment
   datasets plus ferret antisera reagent references.
-pub_date: 2026-08-27
+pub_date: 2026-12-02
 tags:
   - genetic-references
   - sequences
